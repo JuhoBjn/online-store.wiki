@@ -3,9 +3,10 @@ Defininition of Done is a checklist outlining the criteria that must be met befo
 ***
 
 ### Definition of Done
-* The feature must be tested.
-* Code must be reviewed and approved by at least one other developer.
-* The code follows the formatting guidelines configured for the linter.
-* Acceptance criteria for the feature are satisfied.
-* Non-functional requirements are met.
-* Feature is merged into the main branch and deployed to the production environment.
+* Acceptance criteria are defined and met
+* Non-functional requirements are defined and met
+* All unit tests for the code pass
+* The code follows the formatting guidelines of the project
+* Code must be reviewed and approved by at least one other developer
+* Feature is merged into the main branch
+* Feature is deployed to the production environment
