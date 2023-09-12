@@ -37,6 +37,7 @@ Project kick-off meeting.
 #### What will be done next
 * Finalize Wiki table of contents
 * Figure out and document the functional requirements
+* Initialize project backend and frontend
 
 ## Review
 
