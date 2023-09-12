@@ -1,5 +1,3 @@
-Welcome to the online-store wiki!
-
 ## Technology stack
 
 - NodeJS v20
@@ -7,4 +5,3 @@ Welcome to the online-store wiki!
 - React
 - Vite
 - MySQL
-
