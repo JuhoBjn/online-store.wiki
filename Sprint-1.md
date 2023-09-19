@@ -52,6 +52,9 @@ What was done during this sprint:
   * Updated README.md with instructions for running the backend locally
 * Docker containers for running a MySQL database and Adminer db management console for local development.
 
+What was left undone:
+* Initializing the frontend project, will be done during Sprint 2
+
 ## Retrospective
 
 
