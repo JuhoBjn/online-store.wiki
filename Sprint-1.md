@@ -41,6 +41,16 @@ Project kick-off meeting.
 
 ## Review
 
+What was done during this sprint:
+* Decided the technical stack
+* Defined the Ways of Working
+* Wrote the Definition of Done
+* Wrote the SCRUM page in Wiki
+* Added project description to README.md
+* Initialized a backend project with NodeJS and Express
+  * ESLint and Prettier for linting and formatting
+  * Updated README.md with instructions for running the backend locally
+* Docker containers for running a MySQL database and Adminer db management console for local development.
 
 ## Retrospective
 
