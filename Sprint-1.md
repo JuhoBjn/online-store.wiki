@@ -59,3 +59,5 @@ What was left undone:
 
 
 ## Notes
+
+* Riku Kopponen left the project (19.9.)
