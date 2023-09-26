@@ -57,6 +57,14 @@ What was left undone:
 
 ## Retrospective
 
+### What went well
+* Active communication
+* Work platforms were set up quickly
+* Pull requests were handled quickly
+
+### What can be improved
+* Work on consistency of meetings
+  * Set up recurring meeting on Teams
 
 ## Notes
 
