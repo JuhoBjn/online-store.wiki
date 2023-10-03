@@ -11,3 +11,16 @@ All tests will be run as part of the CI/CD pipeline.
 - [Jest](https://jestjs.io/) and [SuperTest](https://github.com/ladjs/supertest#readme) for backend unit tests
 - [Vitest](https://vitest.dev/) for frontend unit tests
 - [Cypress](https://www.cypress.io/) for end-to-end tests
+
+## Manually running the automated tests locally
+
+For backend: 
+
+`npm run test:clean` 
+
+For frontend:
+
+```
+npm run test
+npm run test:e2e
+```
