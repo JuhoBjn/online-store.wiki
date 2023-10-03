@@ -1,10 +1,10 @@
 ## Testing strategy
 
-Automated unit tests will be written and run for all backend features. The unit tests will be run as part of the CI/CD pipeline on GitHub Actions, but running them locally during development is recommended.
+Automated tests will be written and run for all backend features. The integration tests will be run as part of the CI/CD pipeline on GitHub Actions, but running them locally during development is recommended.
 
 Automated tests will be written and run for all frontend features. There will be both unit tests and end-to-end tests.
 
-Regression tests will be run as part of the CI/CD pipeline.
+All tests will be run as part of the CI/CD pipeline.
 
 ## Tools
 
