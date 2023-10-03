@@ -30,7 +30,12 @@
 * Wait for designs from IB students
 
 ## Review
-    
+
+What was done during the sprint:
+- Implemented unit tests for signup and login API endpoints
+- Implemented login and signup API endpoints
+- Finished CI/CD pipeline
+- Wrote the testing page in wiki
 
 ## Retrospective
 
