@@ -10,6 +10,9 @@
 
 ## Weekly
 
+* Discuss api endpoints
+* Shorter meeting due to needing to travel to campus for the mid-term presentations
+
 ## Review
 
 ## Retrospective
