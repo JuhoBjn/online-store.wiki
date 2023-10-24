@@ -15,6 +15,18 @@
 
 ## Review
 
+Things done: 
+* Password reset via email (backend part)
+* More middlewares:
+ - verify token, role, premium status
+* fix e2e pipeline port running test data
+* login/signup page + e2e tests
+* profile details patching api endpoint
+
 ## Retrospective
+
+Time is limited
+Some progress is happening
+No real blockers.
 
 ## Notes
