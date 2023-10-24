@@ -5,7 +5,7 @@
 
 ## Planning
 
-* 
+* Implementing features
 
 ## Weekly
 
