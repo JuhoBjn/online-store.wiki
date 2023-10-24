@@ -1,7 +1,7 @@
 ## Roles during the sprint (Rotating)
 
-* Product owner: 
-* Scrum Master: 
+* Product owner: Juho Björkman
+* Scrum Master: Valtteri Huuskonen
 
 ## Planning
 
