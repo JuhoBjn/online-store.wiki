@@ -7,7 +7,7 @@
 
 * Implementing features
 * GET all user, GET single user and DELETE user endpoint
-* Test user password change
+* change test-user passwords
 * Realtime messaging
 * Thinking/talking about friend request
 
