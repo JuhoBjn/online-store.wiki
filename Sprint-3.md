@@ -25,8 +25,8 @@ Things done:
 
 ## Retrospective
 
-Time is limited
-Some progress is happening
-No real blockers.
+* Time is limited
+* Some progress is happening
+* No real blockers.
 
 ## Notes
