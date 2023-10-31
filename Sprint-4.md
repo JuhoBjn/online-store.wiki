@@ -13,7 +13,18 @@
 
 ## Weekly
 
+* Chatting
+* Socket.io implementation issues discussion
+* Merge some old PRs
+* More discussion about DB design
+
 ## Review
+
+* Good DB design is frustrating (sometimes)
+  + Friend request implementation is underway
+* Socket.io implementation underway
+* CRUD endpoints for users under review
+* TODO activity/event CRUD
 
 ## Retrospective
 
