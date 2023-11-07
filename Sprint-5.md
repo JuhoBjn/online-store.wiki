@@ -11,6 +11,16 @@
 
 ## Weekly
 
+### 7.11.2023
+
+What was done?
+- Sprint planning
+  - Create issues for the sprint and assign them
+
+What will be done?
+- Document the backend API
+- Implement features
+
 ## Review
 
 * Backend for direct chats between users
