@@ -14,12 +14,16 @@
 ### 7.11.2023
 
 What was done?
+- Review of Sprint 4
 - Sprint planning
   - Create issues for the sprint and assign them
 
 What will be done?
 - Document the backend API
 - Implement features
+
+Blockers?
+- None
 
 ## Review
 
