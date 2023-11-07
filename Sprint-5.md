@@ -7,6 +7,7 @@
 
 * Meeting with IB students
 * Implementing features
+* Create documentation of the backend API
 
 ## Weekly
 
