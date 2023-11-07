@@ -28,4 +28,6 @@
 
 ## Retrospective
 
+* Jyri's code got finally merged 🥳  
+
 ## Notes
