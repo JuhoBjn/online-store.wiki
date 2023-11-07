@@ -6,6 +6,7 @@
 ## Planning
 
 * Meeting with IB students
+* Implementing features
 
 ## Weekly
 
