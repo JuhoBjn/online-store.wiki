@@ -17,6 +17,7 @@ What was done?
 - Review of Sprint 4
 - Sprint planning
   - Create issues for the sprint and assign them
+- Merged Jyri's branches to main
 
 What will be done?
 - Document the backend API
