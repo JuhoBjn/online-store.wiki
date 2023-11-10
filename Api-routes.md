@@ -5,7 +5,7 @@
 http://localhost:5000/healthz<br>
 
 ***
-**Signup<br>**
+# **Signup<br>**
 
 POST http://localhost:5000/api/users/signup<br>
 Content-Type: application/json<br>
@@ -15,7 +15,7 @@ Accept: application/json<br>
   "password": "Timothy@tester12345"<br>
 }<br>
 ***
-**Login<br>**
+# **Login<br>**
 
 POST http://localhost:5000/api/users/login<br>
 Content-Type: application/json<br>
@@ -25,7 +25,7 @@ Accept: application/json<br>
   "password": "Timothy@tester12345"<br>
 }<br>
 ***
-**Send password reset link - success<br>**
+# **Send password reset link - success<br>**
 
 POST http://localhost:5000/api/password-reset/send-reset-email<br>
 Content-Type: application/json<br>
@@ -33,7 +33,7 @@ Content-Type: application/json<br>
     "email": "timothy@tester.com"<br>
 }<br>
 ***
-**Send password reset link - email not found<br>**
+# **Send password reset link - email not found<br>**
 
 POST http://localhost:5000/api/password-reset/send-reset-email<br>
 Content-Type: application/json<br>
@@ -41,7 +41,7 @@ Content-Type: application/json<br>
     "email": "does.not.exist@test.example.com"<br>
 }<br>
 ***
-**Reset password - invalid token<br>**
+# **Reset password - invalid token<br>**
 
 POST http://localhost:5000/api/password-reset/set-new-password<br>
 Content-Type: application/json<br>
@@ -50,7 +50,7 @@ Content-Type: application/json<br>
     "password": "newPassword1"<br>
 }<br>
 ***
-**Reset password - expired<br>**
+# **Reset password - expired<br>**
 
 POST http://localhost:5000/api/password-reset/set-new-password<br>
 Content-Type: application/json<br>
@@ -59,7 +59,7 @@ Content-Type: application/json<br>
     "password": "newPassword1"<br>
 }<br>
 ***
-**Reset password - success<br>**
+# **Reset password - success<br>**
 
 POST http://localhost:5000/api/password-reset/set-new-password<br>
 Content-Type: application/json<br>
@@ -68,7 +68,7 @@ Content-Type: application/json<br>
     "password": "newPassword1"<br>
 }<br>
 ***
-**Reset password - fail password checks<br>**
+# **Reset password - fail password checks<br>**
 
 POST http://localhost:5000/api/password-reset/set-new-password<br>
 Content-Type: application/json<br>
@@ -77,7 +77,8 @@ Content-Type: application/json<br>
     "password": "newpassword"<br>
 }<br>
 ***
-**Update user example for name. You can update many values as same by changing the key<br>**
+# **Update user example for name.<br>** 
+**You can update many values as same by changing the key<br>**
 first-name, last_name, email, postal_code, city, country, phone<br>> > 
 
 POST http://localhost:5000/api/users/updateUser<br>
@@ -88,7 +89,7 @@ Content-Type: application/json<br>
     "last_name": "Korhonen",<br>
 }<br>
 ***
-**Find user by id<br>**
+# **Find user by id<br>**
 
 GET http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
@@ -96,7 +97,7 @@ Content-Type: application/json<br>
     "token": "{{token}}"<br>
 }<br>
 ***
-**Find all users<br>**
+# **Find all users<br>**
 
 GET http://localhost:5000/api/users/<br>
 Content-Type: application/json<br>
@@ -104,7 +105,7 @@ Content-Type: application/json<br>
    "token": "{{token}}"<br>
 }<br>
 ***
-**Delete user<br>**
+# **Delete user<br>**
 
 DELETE http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
