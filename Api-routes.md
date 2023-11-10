@@ -1,0 +1,1 @@
+# Here will be soon all api routes listed with examples
