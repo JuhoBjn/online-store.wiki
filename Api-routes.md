@@ -77,7 +77,7 @@ Content-Type: application/json<br>
     "password": "newpassword"<br>
 }<br>
 ***
-# **Update user example for name.<br>** 
+# **Update user information<br>** 
 **Example for name. You can update many values just one call by changing the key<br>**
 first-name, last_name, email, postal_code, city, country, phone<br>> > 
 
