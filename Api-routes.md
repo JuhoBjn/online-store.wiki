@@ -78,7 +78,7 @@ Content-Type: application/json<br>
 }<br>
 ***
 # **Update user example for name.<br>** 
-**You can update many values as same by changing the key<br>**
+**Example for name. You can update many values just one call by changing the key<br>**
 first-name, last_name, email, postal_code, city, country, phone<br>> > 
 
 POST http://localhost:5000/api/users/updateUser<br>
