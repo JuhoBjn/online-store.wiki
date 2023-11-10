@@ -93,22 +93,16 @@ Content-Type: application/json<br>
 
 GET http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
-{<br>
-    "token": "{{token}}"<br>
-}<br>
+Authorization: BEARER {{token}}
 ***
 # **Find all users<br>**
 
 GET http://localhost:5000/api/users/<br>
 Content-Type: application/json<br>
-{<br>
-   "token": "{{token}}"<br>
-}<br>
+Authorization: BEARER {{token}}
 ***
 # **Delete user<br>**
 
 DELETE http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
-{<br>
-    "token": "{{token}}"<br>
-}<br>
+Authorization: BEARER {{token}}
