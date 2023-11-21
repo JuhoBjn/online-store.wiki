@@ -16,6 +16,8 @@ What was done?
 
 What will be done?
 * Get frontend done for IB students tests
+* Finish backend event endpoints
+* Add news create/delete endpoint
 * Documentation for rest of the project
 
 Blockers?
