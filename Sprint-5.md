@@ -64,3 +64,5 @@ Any blockers?
 - Code reviews should be more thorough. Broken code made it through to the main branch.
 
 ## Notes
+
+For documentation: We received the Figma design mockup of pages from the IB students on Friday 2023-11-17 at 16:35.
