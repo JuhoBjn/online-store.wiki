@@ -26,7 +26,7 @@ Tenor Sans fot text
 
 **Here are pictures from figma about design. First comes pages without logged in, then log in and signup and last is pages after log in.**
 
-# **Pages without logged in**
+# **Pages without log in**
 
 ## **Homepage**
 
