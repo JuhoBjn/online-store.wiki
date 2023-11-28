@@ -1,3 +1,7 @@
+## Project kickoff meeting 25.9.2023
+
+### Notes from the kickoff meeting:
+
 Activation service for the elderly.
 - Users create a profile and services are tailored based on the profile.
 - Customize interface based on the customer's age.
@@ -28,3 +32,16 @@ Activation service for the elderly.
 - Logged in view customized based on the user profile
 - Do not cater to people with no knowledge of technology
 - Page listing services available with ability to join
+
+
+## Online meeting 11.10.2023
+
+Quick status update
+
+## Hybrid meeting 9.11.2023
+
+Status update and initial feedback on first features. IB students presented the first design mockup of the home view.
+
+## Online meeting 24.11.2023
+
+Status update and demo.
