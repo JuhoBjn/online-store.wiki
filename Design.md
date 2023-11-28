@@ -1,3 +1,7 @@
+**Notes from the project kickoff meeting**
+
+[Notes](https://github.com/JuhoBjn/online-store/wiki/Kickoff-meeting-notes)
+
 **Link to Figma page**
 
 **https://www.figma.com/file/PM0Kb4iU29ZzjQdZmDtwwV/Figma-basics?type=design&node-id=1669-162202&mode=design**
