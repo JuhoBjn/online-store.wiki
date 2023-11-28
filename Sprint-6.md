@@ -38,6 +38,7 @@ Blockers?
 
 ## Review
 
+* Progress was checked
 
 ## Retrospective
 
