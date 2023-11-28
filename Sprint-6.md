@@ -20,6 +20,19 @@ What will be done?
 * Add news create/delete endpoint
 * Documentation for rest of the project
 
+
+###  28.11.2023
+What was done?
+
+* Documentation for design
+* Suggestion updates from IB students
+* Chat feature almost done
+
+What will be done?
+
+* Other team valuate will be done on tuesday 5.12.2023
+* Chat features will be done 
+
 Blockers?
 * Time
 
