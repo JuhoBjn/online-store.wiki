@@ -26,12 +26,17 @@ What was done?
 
 * Documentation for design
 * Suggestion updates from IB students
+* Lot of small things
 * Chat feature almost done
 
 What will be done?
 
-* Other team valuate will be done on tuesday 5.12.2023
-* Chat features will be done 
+* We will evaluate other team's project on Tuesday 5.12.2023 (hopefully)
+* Chat component will be done
+* Event, News, Help pages
+* Direct Chat
+* Group Chat?
+* Calendar sidebar?
 
 Blockers?
 * Time
