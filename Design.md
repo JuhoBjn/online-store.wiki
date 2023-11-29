@@ -1,6 +1,6 @@
 **Notes from the project kickoff meeting**
 
-[Notes](https://github.com/JuhoBjn/online-store/wiki/Kickoff-meeting-notes)
+[Notes](./Meetings-with-the-client#notes-from-the-kickoff-meeting)
 
 **Link to Figma page**
 
