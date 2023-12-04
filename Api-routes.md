@@ -56,6 +56,7 @@ Content-Type: application/json<br>
     "last_name": "Korhonen",<br>
 }<br>
 ***
+
 # **Find user by id<br>**
 
 GET http://localhost:5000/api/users/{{user_id}}<br>
@@ -103,9 +104,9 @@ PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request
 Content-Type: application/json<br>
 Authorization: Bearer {{token}}
 
-{
-    "status": "denied"
-}
+{<br>
+    "status": "denied"<br>
+}<br>
 
 # **Accept friend request<br>**
 
@@ -113,9 +114,9 @@ PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request
 Content-Type: application/json<br>
 Authorization: Bearer {{token}}
 
-{
-    "status": "accepted"
-}
+{<br>
+    "status": "accepted"<br>
+}<br>
 ***
 
 # **Get list of friends<br>**
