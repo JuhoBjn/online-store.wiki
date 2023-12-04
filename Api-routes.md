@@ -25,7 +25,7 @@ Accept: application/json<br>
   "password": "Timothy@tester12345"<br>
 }<br>
 ***
-# **Send password reset link - success<br>**
+# **Send password reset link <br>**
 
 POST http://localhost:5000/api/password-reset/send-reset-email<br>
 Content-Type: application/json<br>
@@ -33,33 +33,8 @@ Content-Type: application/json<br>
     "email": "timothy@tester.com"<br>
 }<br>
 ***
-# **Send password reset link - email not found<br>**
 
-POST http://localhost:5000/api/password-reset/send-reset-email<br>
-Content-Type: application/json<br>
-{<br>
-    "email": "does.not.exist@test.example.com"<br>
-}<br>
-***
-# **Reset password - invalid token<br>**
-
-POST http://localhost:5000/api/password-reset/set-new-password<br>
-Content-Type: application/json<br>
-{<br>
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhYWFhYWFhLTA2MTUtNGQwNC1hNzk1LTljNTc1NmVmNWY0YyIsImlhdCI6MTY4MTI0NTEyMywiZXhwIjoxNjgxMjQ2MjIzfQ.oh9fSC9MHyk5iX3ZuFoPsd6WXGF5laNg_ysyAULZ1ws",<br> 
-    "password": "newPassword1"<br>
-}<br>
-***
-# **Reset password - expired<br>**
-
-POST http://localhost:5000/api/password-reset/set-new-password<br>
-Content-Type: application/json<br>
-{<br>
-    "token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6ImFhYWFhYWFhLTA2MTUtNGQwNC1hNzk1LTljNTc1NmVmNWY0YyIsImlhdCI6MTY4MTI0NTEyMywiZXhwIjoxNjgxMjQ2MzIzfQ.7O80aKMcONZ7ulFZgfd4tBOB3md4vDg0zG-7A8zTa-U", <br>
-    "password": "newPassword1"<br>
-}<br>
-***
-# **Reset password - success<br>**
+# **Reset password <br>**
 
 POST http://localhost:5000/api/password-reset/set-new-password<br>
 Content-Type: application/json<br>
@@ -68,15 +43,7 @@ Content-Type: application/json<br>
     "password": "newPassword1"<br>
 }<br>
 ***
-# **Reset password - fail password checks<br>**
 
-POST http://localhost:5000/api/password-reset/set-new-password<br>
-Content-Type: application/json<br>
-{<br>
-    "token": "{{token}}", <br>
-    "password": "newpassword"<br>
-}<br>
-***
 # **Update user information<br>** 
 **Example for name. You can update many values just one call by changing the key<br>**
 first-name, last_name, email, postal_code, city, country, phone<br>> > 
@@ -95,14 +62,78 @@ GET http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
 Authorization: BEARER {{token}}
 ***
+
 # **Find all users<br>**
 
 GET http://localhost:5000/api/users/<br>
 Content-Type: application/json<br>
 Authorization: BEARER {{token}}
 ***
+
 # **Delete user<br>**
 
 DELETE http://localhost:5000/api/users/{{user_id}}<br>
 Content-Type: application/json<br>
 Authorization: BEARER {{token}}
+***
+
+# **Send friend request<br>**
+
+POST http://localhost:5000/api/users/{{user_id}}/friend-requests/{{receiver_user_id}}<br>
+Accept: application/json<br>
+Authorization: Bearer {{token}}
+***
+
+# **Get list of sent friend requests<br>**
+
+GET http://localhost:5000/api/users/{{user_id}}/friend-requests/sent<br>
+Accept: application/json<br>
+Authorization: Bearer {{token}}
+***
+
+# **Get list of received friend requests<br>**
+
+GET http://localhost:5000/api/users/{{user_id}}/friend-requests/received<br>
+Accept: application/json<br>
+Authorization: Bearer {{token}}
+
+# **Deny friend request<br>**
+
+PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}<br>
+Content-Type: application/json<br>
+Authorization: Bearer {{token}}
+
+{
+    "status": "denied"
+}
+
+# **Accept friend request<br>**
+
+PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}<br>
+Content-Type: application/json<br>
+Authorization: Bearer {{token}}
+
+{
+    "status": "accepted"
+}
+***
+
+# **Get list of friends<br>**
+
+GET http://localhost:5000/api/users/{{user_id}}/friends<br>
+Accept: application/json<br>
+Authorization: Bearer {{token}}
+***
+
+# **Unfriend a user<br>**
+
+DELETE http://localhost:5000/api/users/{{user_id}}/friends/{{friends_user_id}}<br>
+Accept: application/json<br>
+Authorization: Bearer {{token}}
+***
+
+
+
+
+
+
