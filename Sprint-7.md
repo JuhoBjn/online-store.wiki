@@ -11,6 +11,17 @@
 
 ## Weekly
 
+## 5.12.2023
+
+What has been done?
+- Review of changes made during sprint 6.
+
+What will be done?
+- 
+
+Blockers?
+- 
+
 ## Review
 
 ## Retrospective
