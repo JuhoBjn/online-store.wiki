@@ -44,6 +44,16 @@ Blockers?
 ## Review
 
 * Progress was checked
+* Added the backend and a page to list news and a page to view a single article.
+* Added a sidebar for the news page that displays a calendar containing all of the activities the user has signed up for. Also includes a daily schedule and a button to navigate to the activities page.
+* Tested the features manually in the deployed staging/production environment.
+* Added a help page for logged in users.
+* Added a button to unfriend a user to the user profile page.
+* Added a component for direct chats.
+* Added a page where a user can view their friends and received friend requests.
+* Updated the frontend layout based on the IB students' feedback.
+* Added a tinder-like page where users can find each other.
+* Added a step to GitHub Actions workflows to run Minio to emulate AWS S3 storage in the pipeline.
 
 ## Retrospective
 * Remember everything that should be done. Example make sure that we have link to others group project
