@@ -97,6 +97,7 @@ Authorization: Bearer {{token}}
 GET http://localhost:5000/api/users/{{user_id}}/friend-requests/received<br>
 Accept: application/json<br>
 Authorization: Bearer {{token}}
+***
 
 # **Deny friend request<br>**
 
