@@ -24,3 +24,5 @@ The Product Backlog will be kept on a GitHub Project [here](https://github.com/u
 [Sprint 5](https://github.com/JuhoBjn/online-store/wiki/Sprint-5)
 
 [Sprint 6](https://github.com/JuhoBjn/online-store/wiki/Sprint-6)
+
+[Sprint 7](https://github.com/JuhoBjn/online-store/wiki/Sprint-7)
