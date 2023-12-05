@@ -46,5 +46,6 @@ Blockers?
 * Progress was checked
 
 ## Retrospective
+* Remember everything that should be done. Example make sure that we have link to others group project
 
 ## Notes
