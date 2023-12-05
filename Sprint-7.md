@@ -30,7 +30,6 @@ What will be done?
 * If we have time, make the page more responsive
   * Hamburger menu for the nav links on mobile
   * Check that page layouts work on mobile
-* 
 
 Blockers?
 * Tight deadline
