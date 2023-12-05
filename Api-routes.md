@@ -108,6 +108,7 @@ Authorization: Bearer {{token}}
 {<br>
     "status": "denied"<br>
 }<br>
+***
 
 # **Accept friend request<br>**
 
