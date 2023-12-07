@@ -1,7 +1,8 @@
 # Non functional requirements
 
-* Every critical data transferred encrypted
-
+* Every critical data transferred encrypted.
+* Backend returns only necessery informations for functions.
+* App doesn't gather unnecessery informations from user as GDPR demands.
 
 # Functional requirements
 
