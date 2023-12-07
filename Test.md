@@ -1,6 +1,8 @@
-Test cases will be here
+# Test cases will be here
 
-# **Case 1 - SUCCESS**
+## Manual Testing
+
+###  **Case 1 - SUCCESS**
 
 1. Go to website.<br>
 2. Click join button on home page.<br>
