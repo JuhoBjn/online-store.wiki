@@ -1,6 +1,8 @@
 # General information
 
-* 
+* Goldenage is a full-stack, online activation service for the elderly, made for a course. The client for this project is a group of International Business students. Implementation of the project is done by a group of three software engineering students.
+* Client wanted to have application for elder peoples, where they can communicate and join activities based on their interest.
+* We are much younger than our target persons so the way we design usability can be way that elderly people won't understand.
 
 # Non functional requirements
 
