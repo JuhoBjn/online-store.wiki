@@ -40,3 +40,5 @@ npm run test:e2e
 3. Register user.<br>
 4. Get back to home page<br>
 
+expect: user get registered and and use page as registered user
+
