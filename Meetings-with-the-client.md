@@ -45,3 +45,7 @@ Status update and initial feedback on first features. IB students presented the 
 ## Online meeting 24.11.2023
 
 Status update and demo.
+
+## Online meeting 7.12.2023
+
+Discuss about the presentation.
