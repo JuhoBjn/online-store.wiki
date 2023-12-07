@@ -1,3 +1,7 @@
+# General information
+
+* 
+
 # Non functional requirements
 
 * Every critical data transferred encrypted.
