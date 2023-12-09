@@ -1,142 +1,155 @@
-**@token = {{login.response.body.token}}<br>**
-**@user_id = {{login.response.body.id}}<br>**
+These might not be up-to-date so see the [REST Client file](https://github.com/JuhoBjn/online-store/blob/main/localhost.rest?plain=1) for the more up to date version of the routes.
 
-**Check that backend is even running<br>**
-http://localhost:5000/healthz<br>
+## Check that backend is running
 
-***
-# **Signup<br>**
+```
+GET http://localhost:5000/healthz
+```
 
-POST http://localhost:5000/api/users/signup<br>
-Content-Type: application/json<br>
-Accept: application/json<br>
-{<br>
-  "email": "timothy@tester.com",<br>
-  "password": "Timothy@tester12345"<br>
-}<br>
-***
-# **Login<br>**
+## Signup
 
-POST http://localhost:5000/api/users/login<br>
-Content-Type: application/json<br>
-Accept: application/json<br>
-{<br>
-  "email": "timothy@tester.com",<br>
-  "password": "Timothy@tester12345"<br>
-}<br>
-***
-# **Send password reset link <br>**
+```
+POST http://localhost:5000/api/users/signup
+Content-Type: application/json
+Accept: application/json
+{
+  "email": "timothy@tester.com",
+  "password": "Timothy@tester12345"
+}
+```
 
-POST http://localhost:5000/api/password-reset/send-reset-email<br>
-Content-Type: application/json<br>
-{<br>
-    "email": "timothy@tester.com"<br>
-}<br>
-***
+## Login
 
-# **Reset password <br>**
+```
+POST http://localhost:5000/api/users/login
+Content-Type: application/json
+Accept: application/json
+{
+  "email": "timothy@tester.com",
+  "password": "Timothy@tester12345"
+}
+```
 
-POST http://localhost:5000/api/password-reset/set-new-password<br>
-Content-Type: application/json<br>
-{<br>
-    "token": "{{token}}",<br> 
-    "password": "newPassword1"<br>
-}<br>
-***
+## Send password reset link
 
-# **Update user information<br>** 
-**Example for name. You can update many values just one call by changing the key<br>**
-first-name, last_name, email, postal_code, city, country, phone<br>> > 
+```
+POST http://localhost:5000/api/password-reset/send-reset-email
+Content-Type: application/json
+{
+  "email": "timothy@tester.com"
+}
+```
 
-POST http://localhost:5000/api/users/updateUser<br>
-Content-Type: application/json<br>
-{<br>
-    "token": "{{token}}", <br>
-    "first_name": "Jorma",<br>
-    "last_name": "Korhonen",<br>
-}<br>
-***
+## Reset password
 
-# **Find user by id<br>**
+```
+POST http://localhost:5000/api/password-reset/set-new-password
+Content-Type: application/json
+{
+  "token": "{{token}}",
+  "password": "newPassword1"
+}
+```
 
-GET http://localhost:5000/api/users/{{user_id}}<br>
-Content-Type: application/json<br>
+## Update user information
+
+Example for name. You can update many values just one call by changing the key:value pairs.
+`first_name`, `last_name`, `email`, `postal_code`, `city`, `country`, `phone`
+
+```
+POST http://localhost:5000/api/users/updateUser
+Content-Type: application/json
+{
+  "token": "{{token}}",
+  "first_name": "Jorma",
+  "last_name": "Korhonen",
+}
+```
+
+## Find user by id
+
+```
+GET http://localhost:5000/api/users/{{user_id}}
+Content-Type: application/json
 Authorization: BEARER {{token}}
-***
+```
 
-# **Find all users<br>**
+## Find all users
 
-GET http://localhost:5000/api/users/<br>
-Content-Type: application/json<br>
+```
+GET http://localhost:5000/api/users/
+Content-Type: application/json
 Authorization: BEARER {{token}}
-***
+```
 
-# **Delete user<br>**
+## Delete user
 
-DELETE http://localhost:5000/api/users/{{user_id}}<br>
-Content-Type: application/json<br>
+```
+DELETE http://localhost:5000/api/users/{{user_id}}
+Content-Type: application/json
 Authorization: BEARER {{token}}
-***
+```
 
-# **Send friend request<br>**
+## Send friend request
 
-POST http://localhost:5000/api/users/{{user_id}}/friend-requests/{{receiver_user_id}}<br>
-Accept: application/json<br>
+```
+POST http://localhost:5000/api/users/{{user_id}}/friend-requests/{{receiver_user_id}}
+Accept: application/json
 Authorization: Bearer {{token}}
-***
+```
 
-# **Get list of sent friend requests<br>**
+## Get list of sent friend requests
 
-GET http://localhost:5000/api/users/{{user_id}}/friend-requests/sent<br>
-Accept: application/json<br>
+```
+GET http://localhost:5000/api/users/{{user_id}}/friend-requests/sent
+Accept: application/json
 Authorization: Bearer {{token}}
-***
+```
 
-# **Get list of received friend requests<br>**
+## Get list of received friend requests
 
-GET http://localhost:5000/api/users/{{user_id}}/friend-requests/received<br>
-Accept: application/json<br>
+```
+GET http://localhost:5000/api/users/{{user_id}}/friend-requests/received
+Accept: application/json
 Authorization: Bearer {{token}}
-***
+```
 
-# **Deny friend request<br>**
+## Deny friend request
 
-PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}<br>
-Content-Type: application/json<br>
-Authorization: Bearer {{token}}
-
-{<br>
-    "status": "denied"<br>
-}<br>
-***
-
-# **Accept friend request<br>**
-
-PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}<br>
-Content-Type: application/json<br>
+```
+PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}
+Content-Type: application/json
 Authorization: Bearer {{token}}
 
-{<br>
-    "status": "accepted"<br>
-}<br>
-***
+{
+  "status": "denied"
+}
+```
 
-# **Get list of friends<br>**
+## Accept friend request
 
-GET http://localhost:5000/api/users/{{user_id}}/friends<br>
-Accept: application/json<br>
+```
+PUT http://localhost:5000/api/users/{{user_id}}/friend-requests/{{friend_request_id}}
+Content-Type: application/json
 Authorization: Bearer {{token}}
-***
 
-# **Unfriend a user<br>**
+{
+  "status": "accepted"
+}
+```
 
-DELETE http://localhost:5000/api/users/{{user_id}}/friends/{{friends_user_id}}<br>
-Accept: application/json<br>
+## Get list of friends
+
+```
+GET http://localhost:5000/api/users/{{user_id}}/friends
+Accept: application/json
 Authorization: Bearer {{token}}
-***
+```
 
+## Unfriend a user
 
-
-
-
-
+```
+DELETE http://localhost:5000/api/users/{{user_id}}/friends/{{friends_user_id}}
+Accept: application/json
+Authorization: Bearer {{token}}
+```
