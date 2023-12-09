@@ -19,11 +19,12 @@
 * Acceptance test - how to test that this implemented
 * Link to issue or requirement
 
-#  Technology stack
+# Technology stack
 
 - NodeJS v20
 - ExpressJS
 - React
 - Vite
-- MySQL
+- MySQL (5.7+)
 - S3 compatible object storage (we used MinIO for dev and Cloudflare R2 for staging/prod)
+- SMTP server (we used MailDev for dev and MailJet for staging/prod)
