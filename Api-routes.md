@@ -253,7 +253,7 @@ Authorization: Bearer {{token}}
 
 ### Signup as event attendee
 
-```# @prompt event_id Enter event id
+```
 POST http://localhost:5000/api/events/{{event_id}}/attendees
 Content-Type: application/json
 Authorization: Bearer {{token}}
@@ -265,15 +265,14 @@ Authorization: Bearer {{token}}
 
 ### Get list of event attendees
 
-```# @prompt event_id Enter event id
+```
 GET http://localhost:5000/api/events/{{event_id}}/attendees
 Authorization: Bearer {{token}}
 ```
 
 ### Delete event attendee
 
-```# @prompt event_id Enter event id
-# @prompt user_id Enter user id
+```
 DELETE http://localhost:5000/api/events/{{event_id}}/attendees/{{user_id}}
 Authorization: Bearer {{token}}
 ```
@@ -334,7 +333,7 @@ Authorization: Bearer {{token}}
 
 ### Update news article
 
-```# @prompt news_id Enter news article id
+```
 PATCH http://localhost:5000/api/news/{{news_id}}
 Content-Type: application/json
 Authorization: Bearer {{token}}
@@ -348,7 +347,7 @@ Authorization: Bearer {{token}}
 
 ### Update news article (partial update)
 
-```# @prompt news_id Enter news article id
+```
 PATCH http://localhost:5000/api/news/{{news_id}}
 Content-Type: application/json
 Authorization: Bearer {{token}}
@@ -360,7 +359,7 @@ Authorization: Bearer {{token}}
 
 ### Get news article details
 
-```# @prompt news_id Enter news article id
+```
 GET http://localhost:5000/api/news/{{news_id}}
 Authorization: Bearer {{token}}
 ```
