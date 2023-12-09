@@ -84,7 +84,7 @@ Tenor Sans fot text
 
 # **Database**
 
-![image](https://github.com/JuhoBjn/online-store/assets/91068474/c79a63b1-7f74-4cac-82cb-8cf906b789e3)
+![db-2023-12-10](https://github.com/JuhoBjn/online-store/assets/38670296/1d56e4a0-6365-49c0-8408-f3901b9bde8b)
 
 
 
