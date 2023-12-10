@@ -12,12 +12,7 @@
 
 # Functional requirements
 
-### Feature 1 / User Story 1
-* Description
-* Size (S, M, L, XL)
-* Rough designs (if needed)
-* Acceptance test - how to test that this implemented
-* Link to issue or requirement
+See [notes-from-the-kickoff-meeting](https://github.com/JuhoBjn/online-store/wiki/Meetings-with-the-client#notes-from-the-kickoff-meeting) and [GitHub Repo Issues](https://github.com/JuhoBjn/online-store/issues)
 
 # Technology stack
 
