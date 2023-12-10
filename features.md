@@ -7,9 +7,11 @@ End-user website features:
 - View front page
 - View About page
 - View Contact page
+- View Terms and Conditions page
 - Sign up
-  - Payment screen
-    - User can enter credit card details
+  - Need to agree to Terms and Conditions
+- Payment screen
+  - User can enter credit card details
 - Sign in
   - email/password login
   - Forgot password (send email)
