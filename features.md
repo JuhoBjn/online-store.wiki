@@ -21,9 +21,10 @@ End-user website features:
 
 - Sign out
 - Delete user (need to contact support or use the API)
-- News
+- News page
   - View all news
   - View single news item with more details
+  - See a calendar for the activities the user has signed up to
 - Activities
   - View all activities
   - View single activity with more details
